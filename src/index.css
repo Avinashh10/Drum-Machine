@@ -1,0 +1,123 @@
+#root {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #121212; /* dark background */
+}
+
+.container {
+    outline: 5px solid #222;
+    width: 660px;
+    text-align: center;
+    background-color: #1e1e1e; /* dark panel */
+    position: relative;
+    border-radius: 10px;
+}
+
+.container .pad-bank {
+    width: 332px;
+    height: 272px;
+    display: inline-block;
+    margin: 20px;
+}
+
+.container .pad-bank .item {
+    background-color: #333; /* pad color */
+    margin-top: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.6);
+    width: 100px;
+    height: 80px;
+    display: inline-block;  
+    text-align: center;
+    line-height: 80px;
+    position: relative;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffeb3b; /* yellow text */
+    user-select: none;
+    cursor: pointer;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-right: 10px;
+    transition: background 0.2s, transform 0.1s;
+}
+
+/* active effect */
+.container .pad-bank .item:active {
+    background-color: #ff5722; /* orange when pressed */
+    transform: scale(0.95);
+}
+
+.container .controls-container {
+    width: 240px;
+    height: 272px;
+    display: inline-block;
+    margin: 20px 20px 0 10px;
+    vertical-align: top;
+    color: white;
+}
+
+.container .controls-container .control {
+    width: 100px;
+    margin: auto;
+}
+
+.container .controls-container .control p {
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+.container .controls-container .control .select {
+    margin: auto;
+    border: 1px solid #444;
+    width: 50px;
+    height: 20px;
+    padding: 1px;
+    background-color: #444;
+    border-radius: 5px;
+}
+
+.container .controls-container .control .select .inner {
+    width: 23px;
+    height: 19px;
+    background: #4caf50; /* green toggle */
+    border: 1px solid #222;
+    box-sizing: border-box;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.container .controls-container #display {
+    width: 200px;
+    background-color: #222;
+    color: #00e5ff; /* cyan text */
+    margin: 15px auto;
+    padding: 15px;
+    box-sizing: border-box;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+[type='range'] {
+    -webkit-appearance: none;
+    margin: 12.5px 0;
+    width: 100%;
+}
+
+input[type="range"] {
+    appearance: auto;
+    cursor: pointer;
+    background: transparent;
+    margin: 2px;
+}
+
+/* range thumb */
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background: #ffeb3b; /* yellow knob */
+    cursor: pointer;
+}
